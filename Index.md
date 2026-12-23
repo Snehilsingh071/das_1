@@ -60,4 +60,5 @@ All solved problems organized by pattern/category.
 - [Daily Temperatures](./LeetCode/Medium/Daily%20Temperatures) - *Medium*
 
 ## Trees
+- [Binary Tree Zigzag Level Order Traversal](./LeetCode/Medium/Binary%20Tree%20Zigzag%20Level%20Order%20Traversal) - *Medium*
 - [Binary Tree Inorder Traversal](./LeetCode/Easy/Binary%20Tree%20Inorder%20Traversal) - *Easy*
