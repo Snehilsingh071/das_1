@@ -60,6 +60,7 @@ All solved problems organized by pattern/category.
 - [Daily Temperatures](./LeetCode/Medium/Daily%20Temperatures) - *Medium*
 
 ## Trees
+- [Left View of Binary Tree](./GeeksForGeeks/Easy/Left%20View%20of%20Binary%20Tree) - *Easy*
 - [Vertical Order Traversal of a Binary Tree](./LeetCode/Hard/Vertical%20Order%20Traversal%20of%20a%20Binary%20Tree) - *Hard*
 - [Tree Boundary Traversal](./GeeksForGeeks/Medium/Tree%20Boundary%20Traversal) - *Medium*
 - [Binary Tree Zigzag Level Order Traversal](./LeetCode/Medium/Binary%20Tree%20Zigzag%20Level%20Order%20Traversal) - *Medium*
