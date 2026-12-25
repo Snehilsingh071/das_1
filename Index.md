@@ -35,6 +35,7 @@ All solved problems organized by pattern/category.
 - [Smallest Stable Index I](./LeetCode/Easy/Smallest%20Stable%20Index%20I) - *Easy*
 
 ## Uncategorized
+- [Bulb Switcher II](./LeetCode/Medium/Bulb%20Switcher%20II) - *Medium*
 - [Bulb Switcher](./LeetCode/Medium/Bulb%20Switcher) - *Medium*
 - [Maximum Nesting Depth of the Parentheses](./LeetCode/Easy/Maximum%20Nesting%20Depth%20of%20the%20Parentheses) - *Easy*
 - [Happy Number](./LeetCode/Easy/Happy%20Number) - *Easy*
