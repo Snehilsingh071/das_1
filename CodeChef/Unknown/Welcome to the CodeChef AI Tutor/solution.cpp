@@ -1,13 +1,15 @@
 #include<iostream>
+#include<string>
 using namespace std;
 
 int main() {
-   long long x,y;
-   if(cin >> x >> y) {
-       long long afterdis = x - (x/10);
-       long long finalprice = max(0LL, afterdis - y);
-       cout << finalprice << endl;
+    string s;
+    cin >> s;
+   
+   if(s[0] == 'c' || s[3] == 'f') {
+       cout << "Yes" << endl;
+   } else {
+   cout << "No";
    }
-    return 0;
 }
 
