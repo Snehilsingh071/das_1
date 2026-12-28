@@ -6,4 +6,8 @@
 | **Difficulty** | Unknown |
 | **Language** | cpp |
 | **Solved On** | December 28, 2026 |
-| **Link** | [View Problem](https://www.codechef.com/problems/TWOCOUPONS) |
+| **Link** | [View Problem](https://www.codechef.com/problems/FAVWD) |
+
+## Approach
+
+string
