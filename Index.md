@@ -38,6 +38,7 @@ All solved problems organized by pattern/category.
 - [Smallest Stable Index I](./LeetCode/Easy/Smallest%20Stable%20Index%20I) - *Easy*
 
 ## Uncategorized
+- [Array Search](./GeeksForGeeks/Easy/Array%20Search) - *Easy*
 - [Q1. Maximum Reachable Level](./LeetCode/Easy/Q1%20Maximum%20Reachable%20Level) - *Easy*
 - [Bulb Switcher II](./LeetCode/Medium/Bulb%20Switcher%20II) - *Medium*
 - [Bulb Switcher](./LeetCode/Medium/Bulb%20Switcher) - *Medium*
