@@ -38,6 +38,7 @@ All solved problems organized by pattern/category.
 - [Smallest Stable Index I](./LeetCode/Easy/Smallest%20Stable%20Index%20I) - *Easy*
 
 ## Uncategorized
+- [Traffic Signal Color](./LeetCode/Easy/Traffic%20Signal%20Color) - *Easy*
 - [ABSTWIN](./CodeChef/Unknown/ABSTWIN) - *Unknown*
 - [CARDFLIP](./CodeChef/Unknown/CARDFLIP) - *Unknown*
 - [Array Search](./GeeksForGeeks/Easy/Array%20Search) - *Easy*
