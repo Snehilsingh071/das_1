@@ -49,6 +49,7 @@ All solved problems organized by pattern/category.
 - [Happy Number](./LeetCode/Easy/Happy%20Number) - *Easy*
 
 ## Binary Search
+- [First Bad Version](./LeetCode/Easy/First%20Bad%20Version) - *Easy*
 - [Difference Between Peaks and Valleys](./LeetCode/Easy/Difference%20Between%20Peaks%20and%20Valleys) - *Easy*
 - [Find Peak Element](./LeetCode/Medium/Find%20Peak%20Element) - *Medium*
 - [Find Minimum in Rotated Sorted Array II](./LeetCode/Hard/Find%20Minimum%20in%20Rotated%20Sorted%20Array%20II) - *Hard*
